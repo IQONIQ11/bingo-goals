@@ -1,20 +1,20 @@
-Rock Solid|Equip a Common or higher tiered Rock Pet.
-Gunpowder Collector|Reach 55,000 Gunpowder Collection.
-Strongman|Reach 120  Strength.
-Carry-On|Craft a Large Backpack.
-Sightseer|Visit 7 different public islands.
-Clay Ball Collector|Reach 150,000 Clay Ball Collection.
-Skill Average|Reach a non-cosmetic Skill Average of 10.
-Pair Up!|Find 5 Pairs in the Experimentation Table.
+A Real Head Scratcher|Complete Puzzler's quest
+Bone Collector|Reach 60,000 Bone Collection.
+Podium Position|Obtain a Bronze or higher Medal in Jacob's Farming Contest.
+Fashionable|Wear 18 unique Armor Sets.
+Minion Machine|Obtain 25 unique Minions.
+I Am Speed|Reach 250  Speed.
+Friend Of The Seas|Equip a Common or higher tiered Dolphin Pet.
+Diamond Collector|Reach 40,000 Diamond Collection.
 Cheetah|Obtain a Cheetah Talisman.
-Warrior|Obtain level 10 in the Combat Skill.
-Cocoa Beans Collector|Reach 185,000 Cocoa Beans Collection.
-Commission Master|Complete 4 Commissions in the Dwarven Mines, Crystal Hollows, or Glacite Tunnels.
-A Lost Cause|Kill a Lost Adventurer.
-Powder Collector|Collect 50,000 Mithril Powder.
-Love Is All Around|Obtain a Mediocre Ring of Love.
-Trouble is Brewing...|Brew any level IV or higher potion.
-Fashionable|Wear 7 unique Armor Sets.
-Podium Position|Obtain a Silver or higher Medal in Jacob's Farming Contest.
-Titanic Reforger|Apply the Titanic reforge to an item.
+Petsitter|Upgrade a pet with Kat.
+Amber Crystal|Obtain an Amber Crystal in the Crystal Hollows.
+Miner|Obtain level 5 in the Mining Skill.
+Healthy|Reach 500  Health.
+Skill Average|Reach a non-cosmetic Skill Average of 14.
+Commission Master|Complete 8 Commissions in the Dwarven Mines, Crystal Hollows, or Glacite Tunnels.
+Dirty Reforger|Apply the Dirty reforge to an item.
+Bedazzled|Equip 17 unique Accessories.
+Mushroom Collector|Reach 40,000 Mushroom Collection.
+Fisherman|Wear 4 pieces of the Angler Armor Set.
 Divan's Chance|Place all 5 crystals in the Nucleus in the Crystal Hollows.
